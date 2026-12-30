@@ -16,6 +16,24 @@
       "message": "Wrong file, I guess.",
       "revId": "d475f4e66845063f1a6b0f068129e3127ac34623",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "19476bef_7d4202ff",
+        "filename": "extract-files.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-30T09:52:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dae44be6_96f42b74",
+      "revId": "d475f4e66845063f1a6b0f068129e3127ac34623",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
