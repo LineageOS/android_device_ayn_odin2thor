@@ -16,6 +16,23 @@
       "message": "seems fine",
       "revId": "ee889decf2ae0d773d4fe20675f617df34f4b7f6",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7afb6338_7d4d6e28",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 39236
+      },
+      "writtenOn": "2027-01-01T20:12:48Z",
+      "side": 1,
+      "message": "Güncelle.com.lineageos",
+      "revId": "ee889decf2ae0d773d4fe20675f617df34f4b7f6",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ],
   "submitRequirementResults": [
